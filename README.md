@@ -12,6 +12,7 @@ I am currently studying at **COMSATS University Islamabad, Abbottabad Campus** a
 
 ### 📂 Key Projects
 *   **Alidrees-Enterprises:**  https://sohail995320.github.io/Alidrees-Enterprises/
+*   **JOB-CARD-UI:**
 *   **weather APP:**  https://sohail995320.github.io/Weather-App/
 *   **Calculator:**  https://sohail995320.github.io/Calculator/
 *     ** watch:**   https://sohail995320.github.io/Watch/
