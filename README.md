@@ -44,6 +44,11 @@ Bilingual English/Arabic (RTL) website built for a client business:
 - **Code:** https://github.com/sohail995320/bilal-field-support
 - Tech: React, TypeScript, Firebase Hosting
 
+### Kygnus PK (client website)
+Website for an engine oil products business — product catalogue, about, news and contact pages.
+- **Code:** https://github.com/sohail995320/kygnus-pk
+- Tech: HTML, CSS, JavaScript
+
 ## Skills
 - **Programming:** Python, JavaScript, TypeScript, Java, HTML/CSS
 - **Web & tools:** React, Firebase, Supabase, Git/GitHub, responsive mobile-first design, MySQL
