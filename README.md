@@ -6,13 +6,20 @@ I build software for real people in underserved regions, and I am moving toward 
 
 ## Featured projects
 
-### Sahulat سہولت — *Har sahulat, ek jagah* (every service, one place)
+### Sahulat — *Har sahulat, ek jagah* (every service, one place)
 A live bilingual (Urdu/English) service platform for Dir, Pakistan, starting with doctors and clinics:
 - Doctor search by name, appointment booking with day/time slots, patient tokens, WhatsApp confirmation to clinics
 - Authorised clinic registration with admin approval; clinic dashboards for live availability, appointment confirm/cancel, and token management including walk-ins
 - Designed for non-technical users: Urdu-first interface, large tap targets, no login for patients
 - **Live:** https://sohail995320.github.io/sahulat/ · **Code:** https://github.com/sohail995320/sahulat
 - Tech: JavaScript, Firebase (Firestore, Authentication), GitHub Pages
+
+### Smart Ledger
+A bilingual (English/Urdu) ledger (*khata*) SaaS for small businesses, replacing paper account books:
+- Sign-up/login/password reset, business creation, customers and suppliers, ledger entries with reversals, live balances, printable statements
+- Database row-level security (RLS) so each business sees only its own data
+- **Code:** https://github.com/sohail995320/smart-ledger
+- Tech: React, TypeScript, Vite, Tailwind CSS, Supabase (PostgreSQL, Auth)
 
 ### School Management System
 A full-stack school management system built as a personal practice project:
@@ -21,7 +28,7 @@ A full-stack school management system built as a personal practice project:
 
 ## Skills
 - **Programming:** Python, JavaScript, TypeScript, Java, HTML/CSS
-- **Web & tools:** Firebase, Git/GitHub, responsive mobile-first design, MySQL
+- **Web & tools:** React, Firebase, Supabase, Git/GitHub, responsive mobile-first design, MySQL
 - **Currently training:** Artificial Intelligence using Python (DigiSkills)
 - **Languages:** Pashto (native), Urdu, English
 
