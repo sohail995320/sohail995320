@@ -14,6 +14,13 @@ A live bilingual (Urdu/English) service platform for Dir, Pakistan, starting wit
 - **Live:** https://sohail995320.github.io/sahulat/ · **Code:** https://github.com/sohail995320/sahulat
 - Tech: JavaScript, Firebase (Firestore, Authentication), GitHub Pages
 
+### Mustaqim Air Services
+A full bilingual (English/Urdu) travel agency platform:
+- Public website with travel inquiry, customer portal, role-based agency workspace (six roles, database-enforced)
+- Bookings, travelers, private documents, payments/refunds, account ledger (khata), daily expenses, reports, PDF/Excel exports, audit history
+- **Code:** https://github.com/sohail995320/mustaqim-air-services
+- Tech: React, TypeScript, Supabase (PostgreSQL, Auth, RLS, Edge Functions), Firebase Hosting, automated tests
+
 ### Smart Ledger
 A bilingual (English/Urdu) ledger (*khata*) SaaS for small businesses, replacing paper account books:
 - Sign-up/login/password reset, business creation, customers and suppliers, ledger entries with reversals, live balances, printable statements
