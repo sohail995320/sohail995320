@@ -6,6 +6,12 @@ I build software for real people in underserved regions, and I am moving toward 
 
 ## Featured projects
 
+### HealthPredict AI
+Diabetes and heart disease prediction with Random Forest models and a Streamlit app — group project (team of 3):
+- Data analysis and model training notebooks for both diseases, saved model pipelines, interactive prediction app
+- **Code:** https://github.com/sohail995320/healthpredict-ai
+- Tech: Python, scikit-learn, pandas, Streamlit
+
 ### Sahulat — *Har sahulat, ek jagah* (every service, one place)
 A live bilingual (Urdu/English) service platform for Dir, Pakistan, starting with doctors and clinics:
 - Doctor search by name, appointment booking with day/time slots, patient tokens, WhatsApp confirmation to clinics
@@ -32,6 +38,11 @@ A bilingual (English/Urdu) ledger (*khata*) SaaS for small businesses, replacing
 A full-stack school management system built as a personal practice project:
 - **Code:** https://github.com/sohail995320/school-management
 - Tech: TypeScript, PostgreSQL, Docker, Playwright tests
+
+### Bilal Field Support (client website)
+Bilingual English/Arabic (RTL) website built for a client business:
+- **Code:** https://github.com/sohail995320/bilal-field-support
+- Tech: React, TypeScript, Firebase Hosting
 
 ## Skills
 - **Programming:** Python, JavaScript, TypeScript, Java, HTML/CSS
