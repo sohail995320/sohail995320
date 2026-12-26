@@ -4,7 +4,7 @@
 
 I build software for real people in underserved regions, and I am moving toward **AI / machine learning research** — especially AI for healthcare and public services. Long-term goal: a PhD in AI.
 
-## Featured project
+## Featured projects
 
 ### Sahulat سہولت — *Har sahulat, ek jagah* (every service, one place)
 A live bilingual (Urdu/English) service platform for Dir, Pakistan, starting with doctors and clinics:
@@ -13,6 +13,11 @@ A live bilingual (Urdu/English) service platform for Dir, Pakistan, starting wit
 - Designed for non-technical users: Urdu-first interface, large tap targets, no login for patients
 - **Live:** https://sohail995320.github.io/sahulat/ · **Code:** https://github.com/sohail995320/sahulat
 - Tech: JavaScript, Firebase (Firestore, Authentication), GitHub Pages
+
+### School Management System
+A full-stack school management system built as a personal practice project:
+- **Code:** https://github.com/sohail995320/school-management
+- Tech: TypeScript, PostgreSQL, Docker, Playwright tests
 
 ## Skills
 - **Programming:** Python, JavaScript, TypeScript, Java, HTML/CSS
