@@ -24,14 +24,14 @@ A live bilingual (Urdu/English) service platform for Dir, Pakistan, starting wit
 A full bilingual (English/Urdu) travel agency platform:
 - Public website with travel inquiry, customer portal, role-based agency workspace (six roles, database-enforced)
 - Bookings, travelers, private documents, payments/refunds, account ledger (khata), daily expenses, reports, PDF/Excel exports, audit history
-- **Code:** https://github.com/sohail995320/mustaqim-air-services
+- **Live:** https://mustaqim-air-services.web.app/ · **Code:** https://github.com/sohail995320/mustaqim-air-services
 - Tech: React, TypeScript, Supabase (PostgreSQL, Auth, RLS, Edge Functions), Firebase Hosting, automated tests
 
 ### Smart Ledger
 A bilingual (English/Urdu) ledger (*khata*) SaaS for small businesses, replacing paper account books:
 - Sign-up/login/password reset, business creation, customers and suppliers, ledger entries with reversals, live balances, printable statements
 - Database row-level security (RLS) so each business sees only its own data
-- **Code:** https://github.com/sohail995320/smart-ledger
+- **Live:** https://still-feather-a923.sohailkhan995320.workers.dev/ · **Code:** https://github.com/sohail995320/smart-ledger
 - Tech: React, TypeScript, Vite, Tailwind CSS, Supabase (PostgreSQL, Auth)
 
 ### School Management System
@@ -41,13 +41,16 @@ A full-stack school management system built as a personal practice project:
 
 ### Bilal Field Support (client website)
 Bilingual English/Arabic (RTL) website built for a client business:
-- **Code:** https://github.com/sohail995320/bilal-field-support
+- **Live:** https://bilal-field-support.web.app/ · **Code:** https://github.com/sohail995320/bilal-field-support
 - Tech: React, TypeScript, Firebase Hosting
 
 ### Kygnus PK (client website)
 Website for an engine oil products business — product catalogue, about, news and contact pages.
-- **Code:** https://github.com/sohail995320/kygnus-pk
+- **Live:** https://sohail995320.github.io/kygnus-pk/ · **Code:** https://github.com/sohail995320/kygnus-pk
 - Tech: HTML, CSS, JavaScript
+
+## Portfolio
+**Live portfolio:** https://sohail995320.github.io/My-portfolio/
 
 ## Skills
 - **Programming:** Python, JavaScript, TypeScript, Java, HTML/CSS
